@@ -1,0 +1,105 @@
+<mvc:View xmlns:filterbar="sap.ui.comp.filterbar" 
+        controllerName="ntt.loginpage.controller.View2"
+        xmlns:mvc="sap.ui.core.mvc"
+        xmlns:l="sap.ui.layout"
+        xmlns="sap.m">
+        <Page id="ntt50" title="Registration Form" >
+            <content>
+	            <MessageStrip id="messageStrip" 
+		                    class="sapUiSmallMarginBeginEnd sapUiSmallMarginTopBottom"
+		                    type="Warning"
+		                    text='Note: You Need To Enter  *  Fileds Mondatary'>
+                </MessageStrip>
+
+                <HBox  id="hBox1">
+                    <VBox id="vBox1" class="sapUiSmallMargin tileLayout79" >
+                        <Title text="" id="ntt3" level="H1"></Title>
+                        <Button id="backButton" text="Back" press="onBack"></Button>
+                    </VBox>
+                </HBox>
+   
+                <FlexBox id="flexBox1" width="100%" justifyContent="Center" alignContent="Center" height="100%">
+                    <VBox id="vBox2">
+                        <FlexBox id="flexBox2" justifyContent="Center" class="sapSmallMargin tileLayout89">
+                            <Label id="L_RegForm" text="Registration Form"  design="Bold" class="Headder_text_color"></Label>
+                        </FlexBox>
+
+                        <HBox id="hBox2">
+                            <VBox id="vBox3" class="sapUiSmallMarginEnd">
+                                <Label id="L_FirstName" text="First Name" design="Bold" required="true"></Label>
+                                <Input id="I_Name" width="250px"></Input>
+                            </VBox>
+                            <VBox id="vBox4" >
+                                <Label id="L_LastName" text="Last Name" design="Bold"></Label>
+                                <Input id="I_LastName" width="250px"></Input>
+                            </VBox>
+                        </HBox>
+                            <HBox id="hBox3">
+                                <VBox id="vBox5" class="sapUiSmallEnd">
+                                    <Label id="L_FatherName" text="Father Name" design="Bold" ></Label>
+                                    <Input id="I_FatherName" width="250px"></Input>
+                                </VBox>
+                                <VBox id="vBox6" >
+                                    <Label id="L_MotherName" text="Mother Name" design="Bold"></Label>
+                                    <Input id="I_MotherName" width="250px"></Input>
+                                </VBox>
+                            </HBox>
+                            <HBox id="hBox4">
+                                <VBox id="vBox7" class="sapUiSmallEnd">
+                                    <Label id="L_Email" text="Email" design="Bold" required="true"></Label>
+                                    <Input id="I_Email" width="250px"></Input>
+                                </VBox>
+                            </HBox>
+                            <HBox id="hBox5">
+                                <VBox id="vBox8" class="sapUiSmallEnd">
+                                    <Label id="L_DOB" text="Dob" design="Bold"></Label>
+                                    <DatePicker id="datePicker"/> 
+                                </VBox>
+                                <VBox id="vBox9" class="sapUiSmallEnd">
+                                    <Label id="L_Gender" text="Gender" design="Bold"></Label>
+                                    <HBox id="hBox6">
+                                        <RadioButton id="R_Male" text="Male" groupName="GroupInputListItem" ></RadioButton>
+                                        <RadioButton id="R_Female" text="Female" groupName="GroupInputListItem" />
+                                    </HBox>
+                                </VBox>
+                            </HBox>
+                            <HBox id="hBox7">
+                                <VBox id="vBox10" class="sapUiSmallEnd">
+                                    <Label id="L_Psw" text="Password" design="Bold" required="true"></Label>
+                                    <Input id="I_Psw" maxLength="10" width="250px"></Input>
+                                </VBox>
+                            </HBox>
+
+                            <HBox id="hBox8">
+                                <VBox id="vBox11">
+                                    <Label id="L_Address" text="Address" design="Bold" ></Label>
+                                        <TextArea id="T_Address" rows="5" cols="65"></TextArea>
+                                </VBox>
+                            </HBox>
+                            <HBox id="hBox9">
+                                <CheckBox id="checkBox" selected="true" text="Accepted the above information was true"></CheckBox>
+                            </HBox>
+                            <FlexBox id="flexBox3" justifyContent="Center">
+                                <Button id="submitButton" text="Submit" press="onSubmit" 
+                                class="sapUiSmallMarginBottom" width="280px"></Button>
+                                <!-- <Button id="ntt47"  text="Clear" press="onClear"></Button> -->
+                            </FlexBox>
+                    </VBox>
+                </FlexBox>  
+            </content>
+        </Page>
+</mvc:View>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,27 @@
+<mvc:View controllerName="ntt.loginpage.controller.View1" 
+xmlns:mvc="sap.ui.core.mvc" xmlns:l="sap.ui.layout" xmlns="sap.m">
+   <Page id="page" title="View1">
+      <content>
+         <FlexBox id="FlexBox1" justifyContent="Center" alignItems="Center">
+            <VBox id="Vbox" alignItems="Center" width="100%" >   
+               <Button id="B1" icon="sap-icon://group"/>
+                  <!-- <Text id="T_Login" text="login" class="HeaderLabel sapUiSmallMargin"/> -->
+                  <HBox id="Hbox1">
+                     <Label id="L_EmailOrName" text="Email Address/User Name" width="200px" />
+                     <Input id="I_EmailOrName"  width="200px"  showClearIcon="true"  ></Input>
+                  </HBox>
+    
+                  <HBox id="Hbox2">
+                     <Label id="L_Password"  text="Password" width="200px" />
+                     <Input id="I_Password"   width="200px"  type="Password" ></Input>    
+                  </HBox>
+                  <CheckBox  id="CheckBox" text="Remember Me" selected="true"></CheckBox>
+                  <FlexBox id="FlexBox2" justifyContent="Center" >
+                     <Button id="loginButton" text="Login" type="Accept" class="sapUiSmallMargin" press="onLogin" ></Button>
+                     <Button id="registerButton" text="Register" type="Reject" class="sapUiSmallMargin" press="onRegister"></Button>
+                  </FlexBox>
+            </VBox>
+         </FlexBox>
+      </content>
+   </Page>
+</mvc:View>
